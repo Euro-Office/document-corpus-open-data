@@ -1,0 +1,83 @@
+Open Licence - The Republic of Croatia
+
+
+
+
+This Open Licence grants the Re-user any re-use of the Information subject to the licence, including a spatially and temporally unrestricted,
+free-of-charge, non-exclusive and personal right to re-use the Information under this license.
+
+This Open Licence applies to both content and structure of the relevant data set which represents public sector information as well as to
+metadata pertaining to the Information concerned.
+
+                                                                        I.
+
+The Information and metadata may be exploited both commercially and non-commercially, in particular:
+-reproduced, distributed and made available to third persons
+
+-adapted and combined with the Re-user’s own or third persons’ data to create new data sets
+
+-exploited by integration into internal and external business processes, products and applications in public and non-public electronic networks
+
+                                                                          II.
+
+When re-using the Information, the Re-user must:
+
+-acknowledge the source of the Information by including the attribution statement as specified by the Information Provider/Producer, and include
+the date of its last update
+
+-if the Information Provider does not provide a specific attribution statement, use the following: “Contains public sector information licensed
+under the Open Data Licence”, and provide a link to this licence
+
+-provide a link to the relevant data set (URI) if the Information has been released publicly.
+
+                                                                         III.
+
+Any amendments, editing, redesign or changes made must be indicated as such in the attribution statement.
+
+This licence does not authorise the Re-user to re-use the information so as to suggest an official endorsement of the Re-user or the manner of
+use of the information by the Information Provider.
+
+
+---
+
+Izvorni tekst (Otvorena dozvola Republike Hrvatske):
+
+Otvorena dozvola
+Posljednja izmjena 25.07.2017.
+
+
+
+
+Otvorena dozvola omogućava korisniku svaku uporabu informacija na koje se odnosi, uključujući prostorno i vremenski neograničeno,
+besplatno, neisključivo i osobno pravo uporabe informacija koje su predmet dozvole.
+
+Otvorena dozvola odnosi se i na sadržaj i na strukturu predmetnog skupa podataka koji predstavlja informacije javnog sektora, kao i na
+metapodatke koji se odnose na predmetne informacije.
+
+                                                                      I.
+Informacije i metapodaci mogu se koristiti u komercijalnu i nekomercijalnu svrhu, a osobito:
+
+– reproducirati, distribuirati i stavljati na raspolaganje trećim osobama
+
+– prilagođavati i povezivati s vlastitim podacima i podacima trećih osoba u svrhu stvaranja novih skupova podataka
+
+– iskorištavati integriranjem u unutarnje i vanjske poslovne procese, proizvode i aplikacije u javnim i nejavnim elektroničkim mrežama
+
+                                                                            II.
+
+U slučaju uporabe informacija korisnik se obvezuje:
+
+– navesti izjavu o izvoru informacije kako je naznačena od strane tijela koje je izradilo informaciju te datum zadnje izmjene
+
+– u slučaju da izvor nije naveo izjavu o izvoru, navesti: »Sadrži informacije tijela javne vlasti u skladu s Otvorenom dozvolom«, uz isticanje
+poveznice
+
+– navesti poveznicu na skup podataka (URI), ukoliko je informacija javno objavljena
+
+                                                                            III.
+
+Sve izmjene, uređivanje, novi dizajn ili promjene moraju se naznačiti kao takve u izjavi o izvoru.
+
+Ova dozvola ne ovlašćuje korisnika na takvu uporabu informacija koja bi upućivala na službenu podršku korisnika ili načina uporabe informacija
+od strane pružatelja informacije.
+

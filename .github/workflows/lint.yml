@@ -1,0 +1,25 @@
+name: Lint
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  reuse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: fsfe/reuse-action@676e2d560c9a403aa252096d99fcab3e1132b0f5 # v6.0.0
+
+  sources:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Every file is in sources.tsv with its sha256, and nothing else
+        run: |
+          tail -n +2 sources.tsv | awk -F'\t' '{ print $9 "  " $1 }' | sha256sum --check --quiet
+          diff <(tail -n +2 sources.tsv | cut -f1 | sort) <(git ls-files docx xlsx pptx odt ods | sort)

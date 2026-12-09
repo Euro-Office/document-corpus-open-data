@@ -1,0 +1,966 @@
+version = 1
+
+[[annotations]]
+path = ["README.md", "sources.tsv", "REUSE.toml", ".github/**"]
+SPDX-FileCopyrightText = "2026 Euro-Office contributors"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "docx/de-gleichstellungsplan-der-beh-rde-f-r-wiss-1.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Behörde für Wissenschaft, Forschung, Gleichstellung und Bezirke, https://data.europa.eu/data/datasets/eldorado_-8251ea26-ee58-4800-8614-608d319c0f7f"
+SPDX-License-Identifier = "DL-DE-BY-2.0"
+
+[[annotations]]
+path = "docx/de-2025-1-quartal-bersicht-waffen-und-munit-2.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Behörde für Inneres und Sport – Polizei, https://data.europa.eu/data/datasets/eldorado_-6a090e45-681b-45e3-8f42-71e23c95cd41"
+SPDX-License-Identifier = "DL-DE-BY-2.0"
+
+[[annotations]]
+path = "docx/gb-ukces-employer-perspectives-survey-3.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "UK Commission for Employment and Skills, https://data.europa.eu/data/datasets/ukces-employer-perspectives-survey"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "docx/gr-statistische-details-von-beschwerden-anf-5.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Υπουργείο Υγείας, https://data.gov.gr/dataset/datasetetatietika-etoixeia-katarreaion-2018"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docx/gr-stellungnahmen-in-der-uvp-von-forest-ser-6.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "ΓΑΖΗ ΑΝΑΣΤΑΣΙΑ, https://data.gov.gr/dataset/gnwmodothseis-se-mpe-apo-dasikh-yphresia"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docx/gr-stellungnahmen-in-der-uvp-von-forest-ser-7.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "ΓΑΖΗ ΑΝΑΣΤΑΣΙΑ, https://data.gov.gr/dataset/gnwmodothseis-se-mpe-apo-dasikh-yphresia"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docx/gr-stellungnahmen-in-der-uvp-von-forest-ser-8.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "ΓΑΖΗ ΑΝΑΣΤΑΣΙΑ, https://data.gov.gr/dataset/gnwmodothseis-se-mpe-apo-dasikh-yphresia"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docx/gb-gb-daje-o-idi-sk-m-pr-kazu-9.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Department for Transport, https://data.europa.eu/data/datasets/driving-licence-data"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "docx/fr-unterst-tzung-bei-der-verteilung-der-nat-10.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Ministère de la Culture, https://www.data.gouv.fr/datasets/aide-a-la-distribution-de-la-presse-quotidienne-nationale-2"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "docx/fr-unterst-tzung-bei-der-verteilung-der-nat-11.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Ministère de la Culture, https://www.data.gouv.fr/datasets/aide-a-la-distribution-de-la-presse-quotidienne-nationale-2"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "docx/fr-die-entwicklung-der-verg-tung-von-f-hrun-12.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Association Pour l'Emploi des Cadres, https://www.data.gouv.fr/datasets/levolution-de-la-remuneration-des-cadres-mise-a-jour-edition-2017"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "docx/fr-prevair-luftqualit-tsprognose-f-r-frankr-13.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Prevair Ineris, https://www.data.gouv.fr/datasets/prevair-previsions-de-la-qualite-de-lair-pour-la-france-air-quality-forecasts-for-france"
+SPDX-License-Identifier = "etalab-2.0"
+
+[[annotations]]
+path = "docx/fr-allgemeine-und-technologische-sekundarsc-14.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Ministères de l'Éducation nationale, https://www.data.gouv.fr/datasets/programmes-denseignement-de-seconde-generale-et-technologique-a-partir-de-2019"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "docx/fr-allgemeine-und-technologische-sekundarsc-15.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Ministères de l'Éducation nationale, https://www.data.gouv.fr/datasets/programmes-denseignement-de-seconde-generale-et-technologique-a-partir-de-2019"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "docx/fr-allgemeine-und-technologische-sekundarsc-16.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Ministères de l'Éducation nationale, https://www.data.gouv.fr/datasets/programmes-denseignement-de-seconde-generale-et-technologique-a-partir-de-2019"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "docx/de-2025-2-quartal-bersicht-waffen-und-munit-17.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Behörde für Inneres und Sport – Polizei, https://data.europa.eu/data/datasets/eldorado_-1ae740e7-e4c3-4449-9d1a-1d1bb08731ae"
+SPDX-License-Identifier = "DL-DE-BY-2.0"
+
+[[annotations]]
+path = "docx/de-gutachten-wasserrechtsantrag-wasserwerk--18.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Hamburger Wasserwerke GmbH, https://data.europa.eu/data/datasets/upload_extern-63f9253c-53cc-4fd3-8a00-37b3d144004d"
+SPDX-License-Identifier = "DL-DE-BY-2.0"
+
+[[annotations]]
+path = "docx/gr-p-d-o-ath-penteli-savivaldyb-s-2016-m-mo-19.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "ΝΠΔΔ ΟΠΑΘ, https://data.gov.gr/dataset/npdd-o-p-a8-dhmoy-pentelhs-pinakas-telwn-kai-syndromwn-etoys-2016"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docx/EUROPE-metadaten-20.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Joint Research Centre, https://data.europa.eu/data/datasets/d1273f64-334f-4b2a-99cd-ec7ec279164b"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docx/fr-donn-es-d-activit-en-lien-avec-le-cancer-21.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Institut National du Cancer, https://www.data.gouv.fr/datasets/donnees-dactivite-en-lien-avec-le-cancer-dans-les-etablissements-de-sante-en-france"
+SPDX-License-Identifier = "etalab-2.0"
+
+[[annotations]]
+path = "docx/fr-seaports-locations-daten-22.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Upply, https://www.data.gouv.fr/datasets/seaports-locations-data"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docx/fr-data-and-r-code-for-the-manuscript-reduc-23.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Romain Nandillon, https://www.data.gouv.fr/datasets/data-and-r-code-for-the-manuscript-reducing-pesticide-use-through-the-adaptation-of-crop-management-strategies-has-little-impact-on-farm-economic-performance"
+SPDX-License-Identifier = "etalab-2.0"
+
+[[annotations]]
+path = "docx/fr-beratungen-2016-24.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Les Lilas, https://www.data.gouv.fr/datasets/deliberations-2016"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "docx/fr-entfernte-geografische-beziehungen-der-2-25.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Ministère chargé des Sports, https://www.data.gouv.fr/datasets/relations-geographiques-distantes-des-licences-2013-des-federations-sportives-a-leur-club"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "docx/be-eurobaromeeter-3-1975-26.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Université catholique de Louvain, https://data.europa.eu/data/datasets/doi-10-34934-dvn-zixcrj"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docx/be-eurobarometer-38-1-consummer-bescherming-27.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Université catholique de Louvain, https://data.europa.eu/data/datasets/doi-10-34934-dvn-t0zoj5"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docx/ie-busparkplatz-dcc-28.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Dublin City Council, https://data.smartdublin.ie/dataset/coach-parking-dcc"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docx/ie-busparkplatz-dcc-29.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Dublin City Council, https://data.smartdublin.ie/dataset/coach-parking-dcc"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docx/hr-tkoni-valla-rakenduskava-30.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Općina Tkon, https://data.europa.eu/data/datasets/provedbeni-program-opcine-tkon"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "docx/hr-kutjevo-linna-p-hikiri-31.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Grad Kutjevo, https://data.europa.eu/data/datasets/statut-grada-kutjeva"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "docx/be-halbstrukturierter-interview-leitfaden-f-33.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "data-gov-be, https://data.europa.eu/data/datasets/doi-10-34934-dvn-juocr8"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docx/be-halbstrukturierter-interview-leitfaden-f-34.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "data-gov-be, https://data.europa.eu/data/datasets/doi-10-34934-dvn-juocr8"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docx/hr-ibeniko-miesto-ikimokyklinio-ugdymo-vie--35.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Grad Šibenik, https://data.europa.eu/data/datasets/program-javnih-potreba-u-predskolskom-odgoju-i-obrazovanju-grada-sibenika-za-2026-godinu"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "docx/hr-programma-van-openbare-behoeften-op-het--36.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Grad Šibenik, https://data.europa.eu/data/datasets/program-javnih-potreba-u-kulturi-tehnickoj-kulturi-i-znanosti-grada-sibenika-za-2026-godinu"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "docx/hr-a-avican-kunnan-talousarvio-vuodeksi-202-37.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Općina Čađavica, https://data.europa.eu/data/datasets/proracun-opcine-cadavica-za-2025-g-s-projekcijama-za-2026-g-i-2027-g"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "docx/hr-program-zdravstvene-za-tite-i-pomo-i-soc-38.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Grad Šibenik, https://data.europa.eu/data/datasets/program-zdravstvene-zastite-i-pomoci-socijalno-ugrozenim-nemocnim-i-drugim-osobama-grada-sibenika"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "docx/hr-f-rteckning-ver-handelssoietyn-i-pitoma--39.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Općina Pitomača, https://data.europa.eu/data/datasets/popis-trgovackih-drustva-u-vecinskom-vlasnistvu-opcine-pitomaca"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "docx/hr-selnica-omavalitsuse-2022-aasta-eelarve-40.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Općina Selnica, https://data.europa.eu/data/datasets/proracun-opcine-selnica-za-2022-godinu"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "docx/hr-selnica-omavalitsuse-2022-aasta-eelarve-41.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Općina Selnica, https://data.europa.eu/data/datasets/proracun-opcine-selnica-za-2022-godinu"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "docx/hr-selnica-omavalitsuse-2022-aasta-eelarve-42.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Općina Selnica, https://data.europa.eu/data/datasets/proracun-opcine-selnica-za-2022-godinu"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "docx/hr-2021-m-sutar-i-registras-43.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Općina Posedarje, https://data.europa.eu/data/datasets/registra-ugovora-za-2021-godinu"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "docx/de-integrierte-strategie-phoenix-viertel-44.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Bezirksamt Harburg, https://data.europa.eu/data/datasets/eldorado_-38d7a65d-3cff-4402-be68-b0207ee87ef4"
+SPDX-License-Identifier = "DL-DE-BY-2.0"
+
+[[annotations]]
+path = "docx/de-integrierte-strategie-phoenix-viertel-45.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Bezirksamt Harburg, https://data.europa.eu/data/datasets/eldorado_-38d7a65d-3cff-4402-be68-b0207ee87ef4"
+SPDX-License-Identifier = "DL-DE-BY-2.0"
+
+[[annotations]]
+path = "docx/gr-atmaks-anas-piepras-jums-46.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Κωνσταντίνα Υφαντή, https://data.gov.gr/dataset/aithsh-epistrofhs-xrhmatwn"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docx/gr-antrag-auf-hypothekenbeschr-nkung-47.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Κωνσταντίνα Υφαντή, https://data.gov.gr/dataset/aithsh-gia-periorismo-ypo8hkhs"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docx/gr-doc-48.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "ΔΙΕΥΘΥΝΣΗ ΔΙΟΙΚΗΤΙΚΗΣ ΟΡΓΑΝΩΣΗΣ ΚΑΙ ΕΠΟΠΤΕΙΑΣ ΝΟΜΙΚΩΝ ΠΡΟΣΩΠΩΝ ‐ ΤΜΗΜΑ ΟΡΓΑΝΩΣΗΣ ΚΑΙ ΑΠΛΟΥΣΤΕΥΣΗΣ, https://data.gov.gr/dataset/organismos-ypoyrgeioy"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docx/gr-antrag-auf-aussetzung-des-darlehens-49.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "Κωνσταντίνα Υφαντή, https://data.gov.gr/dataset/aithsh-anastolhs-daneioy"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docx/gr-resultaten-van-gezondheidsaudits-van-voe-50.docx"
+precedence = "override"
+SPDX-FileCopyrightText = "data-gov-gr, https://data.gov.gr/dataset/apotelesmata-ygeionomikwn-elegxwn-epixeirhsewn-trofimwn-kai-potwn"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "ods/gb-doc-1.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Department for Environment, Food and Rural Affairs, https://data.europa.eu/data/datasets/single-use-plastic-carrier-bags-charge-data-for-england"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "ods/gb-wyj-tki-od-mi-dzyrz-dowych-moratori-w-do-5.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Home Office, https://data.europa.eu/data/datasets/exceptions-to-government-moratoria-recruitment-home-office"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "ods/gb-wyj-tki-od-mi-dzyrz-dowych-moratori-w-do-6.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Home Office, https://data.europa.eu/data/datasets/exceptions-to-government-moratoria-recruitment-home-office"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "ods/gb-wyj-tki-od-mi-dzyrz-dowych-moratori-w-do-7.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Home Office, https://data.europa.eu/data/datasets/exceptions-to-government-moratoria-recruitment-home-office"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "ods/gb-ukces-istra-ivanje-o-vje-tinama-poslodav-8.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "UK Commission for Employment and Skills, https://data.europa.eu/data/datasets/ukces-employer-skills-survey-2013"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "ods/gb-ukces-istra-ivanje-o-vje-tinama-poslodav-9.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "UK Commission for Employment and Skills, https://data.europa.eu/data/datasets/ukces-employer-skills-survey-2013"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "ods/gb-ukces-istra-ivanje-o-vje-tinama-poslodav-10.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "UK Commission for Employment and Skills, https://data.europa.eu/data/datasets/ukces-employer-skills-survey-2013"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "ods/gb-lieux-de-culte-11.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "HM Passport Office, https://data.europa.eu/data/datasets/places-of-worship"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "ods/gb-daje-o-v-konnosti-12.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "The Disclosure and Barring Service, https://data.europa.eu/data/datasets/performance-figures"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "ods/pt-berufsverb-nde-und-arbeitsorganisationen-13.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Arquivo.pt - pesquise páginas do passado, https://dados.gov.pt/datasets/associacoes-profissionais-e-organizacoes-do-trabalho-websites-e-historico-no-arquivo-pt"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "ods/pt-feuerwehr-in-portugal-webseiten-und-gesc-14.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Arquivo.pt - pesquise páginas do passado, https://dados.gov.pt/datasets/bombeiros-em-portugal-websites-e-historico-preservado-no-arquivo-pt"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "ods/pt-freimaurerei-in-portugal-webseiten-und-g-15.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Arquivo.pt - pesquise páginas do passado, https://dados.gov.pt/datasets/maconaria-em-portugal-websites-e-historico-no-arquivo-pt"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "ods/ie-doc-16.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Met Éireann, https://data.gov.ie/www.met.ie"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "ods/nl-verbrauchsteuererkl-rung-f-r-bier-7-11-p-18.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "dataportaal-van-de-nederlandse-overheid, https://data.europa.eu/data/datasets/bier-aangifte-accijns-7-11-plato-2017-bijz-tarief"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "ods/nl-berwachungsregelungen-f-r-den-sekundarbe-19.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "dataportaal-van-de-nederlandse-overheid, https://data.europa.eu/data/datasets/toezichtarrangementen-voortgezet-onderwijs-2014"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "ods/ie-ffentliches-realm-street-engagement-dcc-20.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Dublin City Council, https://data.smartdublin.ie/dataset/public-realm-street-engagement"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "ods/fr-anzahl-der-nationalen-personalausweise-d-22.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Métropole Nice Côte d'Azur, https://opendata.nicecotedazur.org/data/dataset/nombre-de-cartes-nationales-d-identite-delivrees-par-mois-et-par-mairie-annexe-pour-2014"
+SPDX-License-Identifier = "etalab-2.0"
+
+[[annotations]]
+path = "ods/nl-2016-m-mineralin-s-alyvos-akcizo-deklara-23.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "dataportaal-van-de-nederlandse-overheid, https://data.europa.eu/data/datasets/aangifte-accijns-minerale-olien-2016"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "ods/fr-espaces-de-bon-fonctionnement-de-divagat-24.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "DREAL Bourgogne-Franche-Comté, https://ckan2.data.arnia-bfc.fr/dataset/espaces-de-bon-fonctionnement-de-divagation-et-de-mobilite-fonctionnelle-des-cours-deau-bourgogne-f"
+SPDX-License-Identifier = "etalab-2.0"
+
+[[annotations]]
+path = "ods/fr-allgemeine-informationen-zu-friedh-fen-25.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Métropole Nice Côte d'Azur, https://opendata.nicecotedazur.org/data/dataset/informations-generales-sur-les-cimetieres"
+SPDX-License-Identifier = "etalab-2.0"
+
+[[annotations]]
+path = "ods/fr-provinzwahlen-2015-nogent-sur-marne-26.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "ACTION Nogent-sur-Marne, https://www.data.gouv.fr/datasets/elections-departementales-2015-nogent-sur-marne"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "ods/fr-liste-der-tutorials-tutorialgeo-27.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "plateforme-ouverte-des-donnees-publiques-francaises, https://www.data.gouv.fr/datasets/liste-des-tutoriels-tutorielgeo"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "ods/fr-ffentliche-wlan-hotspots-28.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Ville de Nevers, https://www.data.gouv.fr/datasets/points-dacces-publics-wifi-1"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "ods/fr-animanice-abonnements-2015-2016-29.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Métropole Nice Côte d'Azur, https://opendata.nicecotedazur.org/data/dataset/abonnements-animanice-2015-2016"
+SPDX-License-Identifier = "etalab-2.0"
+
+[[annotations]]
+path = "ods/fr-referenzdosen-indikator-f-r-die-h-ufigke-30.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Ministère de l'Agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, https://www.data.gouv.fr/datasets/doses-de-reference-indicateur-de-frequence-de-traitements-phytosanitaires"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "ods/fr-referenzdosen-indikator-f-r-die-h-ufigke-31.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Ministère de l'Agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, https://www.data.gouv.fr/datasets/doses-de-reference-indicateur-de-frequence-de-traitements-phytosanitaires"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "ods/fr-liste-der-esf-beg-nstigten-in-midi-pyr-n-32.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Préfecture de la région Occitanie, https://www.data.gouv.fr/datasets/liste-des-beneficiaires-fse-de-midi-pyrenees-en-2007"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "ods/fr-daten-der-klimastation-darbounouse-33.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Parc Naturel Régional du Vercors, https://www.data.gouv.fr/datasets/donnees-de-la-station-climatique-de-darbounouse"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "ods/pt-unternehmen-alto-t-mega-2019-nach-cae-or-34.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Comunidade Intermunicipal do Alto Tâmega e Barroso, https://dados.gov.pt/datasets/empresas-alto-tamega-2019-por-cae-localidade-e-codigo-postal"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "ods/pt-centroides-der-orte-alto-t-mega-und-barr-35.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Comunidade Intermunicipal do Alto Tâmega e Barroso, https://dados.gov.pt/datasets/centroides-dos-lugares-do-alto-tamega-e-barroso"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "ods/hr-rekords-tal-infrastruttura-muni-ipali-fi-37.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Općina Gvozd, https://data.europa.eu/data/datasets/evidencija-komunalne-infrastrukture-na-podrucju-opcine-gvozd"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "ods/de-iaur-s-reino-vestfalijos-dvira-i-pramon--40.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Open.NRW, https://data.europa.eu/data/datasets/e75901a2-9f8a-44ea-9053-620a6848f336"
+SPDX-License-Identifier = "DL-DE-BY-2.0"
+
+[[annotations]]
+path = "ods/de-zam-stnanci-v-cyklistick-m-pr-myslu-seve-42.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Open.NRW, https://data.europa.eu/data/datasets/e26eddb4-0cc3-4d11-a25c-986a6d45d66e"
+SPDX-License-Identifier = "DL-DE-BY-2.0"
+
+[[annotations]]
+path = "ods/ie-doc-43.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Met Éireann, https://data.gov.ie/www.met.ie"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "ods/ie-doc-44.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Met Éireann, https://data.gov.ie/www.met.ie"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "ods/ie-ausgaben-und-einnahmenbudgets-dcc-45.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Dublin City Council, https://data.smartdublin.ie/dataset/dublin-city-council-spending-and-revenue-budgets"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "ods/ie-ausgaben-und-einnahmenbudgets-dcc-46.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Dublin City Council, https://data.smartdublin.ie/dataset/dublin-city-council-spending-and-revenue-budgets"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "ods/hr-kommunale-infrastruktur-48.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Općina Pašman, https://data.europa.eu/data/datasets/data-gov-hr-ckan-dataset-komunalna-infrastruktura"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "ods/hr-kommunale-infrastruktur-49.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Općina Pašman, https://data.europa.eu/data/datasets/data-gov-hr-ckan-dataset-komunalna-infrastruktura"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "ods/hr-kommunale-infrastruktur-50.ods"
+precedence = "override"
+SPDX-FileCopyrightText = "Općina Pašman, https://data.europa.eu/data/datasets/data-gov-hr-ckan-dataset-komunalna-infrastruktura"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "odt/gb-prezenty-i-go-cinno-doradc-w-specjalnych-1.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Home Office, https://data.europa.eu/data/datasets/special-advisers-home-office"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "odt/gb-prezenty-i-go-cinno-doradc-w-specjalnych-2.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Home Office, https://data.europa.eu/data/datasets/special-advisers-home-office"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "odt/gb-prezenty-i-go-cinno-doradc-w-specjalnych-3.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Home Office, https://data.europa.eu/data/datasets/special-advisers-home-office"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "odt/gb-veev-tuandmestikud-4.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Department for Environment, Food and Rural Affairs, https://data.europa.eu/data/datasets/water-abstraction-data-sets"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "odt/gb-anonimizuoti-mot-testai-ir-rezultatai-6.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Department for Transport, https://data.europa.eu/data/datasets/anonymised_mot_test"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "odt/fr-consommation-des-contenus-culturels-et-s-7.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Arcom - Autorité de Régulation de la Communication Audiovisuelle et Numérique, https://www.data.gouv.fr/datasets/consommation-des-contenus-culturels-et-sportifs-numeriques-barometre"
+SPDX-License-Identifier = "etalab-2.0"
+
+[[annotations]]
+path = "odt/at-ogd-gedicht-wien-8.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "open-data-portal-austria, https://data.europa.eu/data/datasets/stadt-wien_ogdgedichtwien"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "odt/fr-aktueller-stand-der-digitalisierung-in-t-9.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Laboratoire Théâtres & Médiations Numériques, https://www.data.gouv.fr/datasets/etat-des-lieux-du-numerique-dans-les-theatres-en-france"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "odt/fr-nationale-konzertierung-zum-thema-digita-10.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Conseil National du Numérique, https://www.data.gouv.fr/datasets/concertation-nationale-sur-le-numerique-2"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "odt/fr-nationale-konzertierung-zum-thema-digita-11.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Conseil National du Numérique, https://www.data.gouv.fr/datasets/concertation-nationale-sur-le-numerique-2"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "odt/fr-nationale-konzertierung-zum-thema-digita-12.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Conseil National du Numérique, https://www.data.gouv.fr/datasets/concertation-nationale-sur-le-numerique-2"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "odt/fr-wahrnehmungen-und-verwendungen-von-e-boo-13.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Arcom - Autorité de Régulation de la Communication Audiovisuelle et Numérique, https://www.data.gouv.fr/datasets/perceptions-et-usages-du-livre-numerique-2014"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "odt/fr-ffnung-der-ffentlichen-wohnungsdaten-ber-14.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Etalab, https://www.data.gouv.fr/datasets/ouverture-des-donnees-publiques-du-logement-rapport-et-cartographie"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "odt/fr-lehrplan-f-r-den-kindergarten-15.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Ministères de l'Éducation nationale, https://www.data.gouv.fr/datasets/programme-denseignement-de-lecole-maternelle"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "odt/fr-lehrpl-ne-der-grundschule-und-der-hochsc-16.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Ministères de l'Éducation nationale, https://www.data.gouv.fr/datasets/programmes-denseignement-de-lecole-elementaire-et-du-college-cycles-2-3-et-4"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "odt/hr-bud-et-gminy-eminac-17.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Općina Čeminac, https://data.europa.eu/data/datasets/proracun-opcine-ceminac"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "odt/hr-bud-et-gminy-eminac-18.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Općina Čeminac, https://data.europa.eu/data/datasets/proracun-opcine-ceminac"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "odt/hr-bud-et-gminy-eminac-19.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Općina Čeminac, https://data.europa.eu/data/datasets/proracun-opcine-ceminac"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "odt/fr-verzeichnis-der-berufe-und-kompetenzen-d-20.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Direction interministérielle du numérique, https://www.data.gouv.fr/datasets/referentiel-des-metiers-et-competences-des-systemes-dinformation-et-de-communication-sic-juillet-2016"
+SPDX-License-Identifier = "LicenseRef-etalab-1.0"
+
+[[annotations]]
+path = "odt/fr-caract-ristiques-des-ea-avec-une-activit-21.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Lisa Vincent, https://www.data.gouv.fr/datasets/caracteristiques-des-ea-avec-une-activite-delevage-selon-le-fait-davoir-accueilli-la-premiere-installation-dun-ou-de-plusieurs-chefs-dexploitation-entre-2010-et-2020-par-orientation-de-production-1"
+SPDX-License-Identifier = "etalab-2.0"
+
+[[annotations]]
+path = "odt/fr-caract-ristiques-des-ea-avec-une-activit-22.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Lisa Vincent, https://www.data.gouv.fr/datasets/caracteristiques-des-ea-avec-une-activite-delevage-selon-le-fait-davoir-accueilli-la-premiere-installation-dun-ou-de-plusieurs-chefs-dexploitation-entre-2010-et-2020-par-orientation-de-production-1"
+SPDX-License-Identifier = "etalab-2.0"
+
+[[annotations]]
+path = "odt/it-uniba-absolventen-23.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Università degli Studi di Bari - Aldo Moro, https://opendata.uniba.it/dataset/d79fd356-b6f2-44e0-a41b-77c199e00277#"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "odt/it-matera-linna-p-hikiri-kinnitatud-c-c-nr--24.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Redazione OD, https://dati.comune.matera.it/dataset/statuto-comunale-della-citta-di-matera-approvato-con-delibera-di-c-c-n-25-del-14-04-2015#"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "odt/it-pokyny-pro-opendata-25.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Redazione OD, https://dati.comune.matera.it/dataset/linee-guida-opendata#"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "odt/ie-solar-radiation-data-26.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Met Éireann, https://data.europa.eu/data/datasets/b339850d-1ada-49b0-adf6-d7d8fa855635"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "odt/at-li-i-tal-belt-ta-salzburg-1966-27.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Stadt Salzburg, https://data.europa.eu/data/datasets/5fb14fb5-0391-4939-a2a1-651ce8a94a74"
+SPDX-License-Identifier = "CC-BY-3.0-AT"
+
+[[annotations]]
+path = "odt/gb-st-jeksponeringsdata-runde-3-28.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Department for Environment, Food and Rural Affairs, https://data.europa.eu/data/datasets/noise-exposure-data-round-3"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "odt/de-r-amhamharc-ar-rialtas-st-it-na-r-ine-th-29.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Staatskanzlei des Landes NRW, https://data.europa.eu/data/datasets/8c719b37-1bc8-5138-9d80-84f52f9e13a9"
+SPDX-License-Identifier = "DL-DE-ZERO-2.0"
+
+[[annotations]]
+path = "odt/it-matera-linna-loomade-kaitse-ja-heaolu-ld-30.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Redazione OD, https://dati.comune.matera.it/dataset/regolamento-comunale-per-la-tutela-ed-il-benessere-degli-animali-della-citta-di-matera#"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "odt/gr-administrazzjoni-de-entralita-tal-attika-31.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "ΓΑΖΗ ΑΝΑΣΤΑΣΙΑ, https://data.gov.gr/dataset/apokentrwmenh-dioikhsh-attikhs"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "odt/gr-administrazzjoni-de-entralita-tal-attika-32.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "ΓΑΖΗ ΑΝΑΣΤΑΣΙΑ, https://data.gov.gr/dataset/apokentrwmenh-dioikhsh-attikhs"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "odt/ie-24-hours-of-climate-station-data-33.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Met Éireann, https://data.europa.eu/data/datasets/bd80fe0f-0d9a-4c96-a088-51ebe2b69277"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "odt/hr-l-gumu-re-istrs-34.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Općina Sveti Đurđ, https://data.europa.eu/data/datasets/file-c-users-kristina-downloads-evidencija-svih-ugovora-za-2023-godinu-2-pdf"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "odt/it-eksamid-li-pilaste-kraadi-kursused-2018--35.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Università degli Studi di Bari - Aldo Moro, https://opendata.uniba.it/dataset/6eaabc29-20b7-4c69-8c05-586c9e8299c0#"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "odt/at-zalcburgas-provinces-galvaspils-tas-subs-36.odt"
+precedence = "override"
+SPDX-FileCopyrightText = "Stadt Salzburg, https://data.europa.eu/data/datasets/eea0298a-bf95-4c32-abd7-25a7470f20ed"
+SPDX-License-Identifier = "CC-BY-3.0-AT"
+
+[[annotations]]
+path = "pptx/fi-e-usluge-i-arhitektura-vo-enja-predmeta-2.pptx"
+precedence = "override"
+SPDX-FileCopyrightText = "ELY-keskusten ja TE-toimistojen kehittämis- ja hallintokeskus, https://data.europa.eu/data/datasets/5c8ddae2-5959-4337-b1ee-0d892154d547"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "pptx/fi-e-usluge-i-arhitektura-vo-enja-predmeta-3.pptx"
+precedence = "override"
+SPDX-FileCopyrightText = "ELY-keskusten ja TE-toimistojen kehittämis- ja hallintokeskus, https://data.europa.eu/data/datasets/5c8ddae2-5959-4337-b1ee-0d892154d547"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "pptx/fi-e-usluge-i-arhitektura-vo-enja-predmeta-4.pptx"
+precedence = "override"
+SPDX-FileCopyrightText = "ELY-keskusten ja TE-toimistojen kehittämis- ja hallintokeskus, https://data.europa.eu/data/datasets/5c8ddae2-5959-4337-b1ee-0d892154d547"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "pptx/gb-valsts-diab-ta-audits-diab-ta-profilakse-12.pptx"
+precedence = "override"
+SPDX-FileCopyrightText = "NHS Digital, https://data.europa.eu/data/datasets/national-diabetes-audit-diabetes-prevention-programme-2017-18-diagnoses-and-demographics"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "pptx/hr-gornja-stubican-kunnan-talousarvio-vuode-17.pptx"
+precedence = "override"
+SPDX-FileCopyrightText = "Općina Gornja Stubica, https://data.europa.eu/data/datasets/proracun-opcine-gornja-stubica-za-2023-godinu"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "pptx/hr-kutjevas-pils-tas-2022-gada-bud-ets-ar-p-18.pptx"
+precedence = "override"
+SPDX-FileCopyrightText = "Grad Kutjevo, https://data.europa.eu/data/datasets/proracun-grada-kutjeva-za-2022-godinu-sa-projekcijama-za-2023-i-2024-godinu"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "pptx/hr-citizen-s-guide-to-the-2022-budget-19.pptx"
+precedence = "override"
+SPDX-FileCopyrightText = "Općina Tkon, https://data.europa.eu/data/datasets/vodic-za-gradane-uz-proracun-za-2022-godinu"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "pptx/hr-citizen-s-guide-to-the-2022-budget-20.pptx"
+precedence = "override"
+SPDX-FileCopyrightText = "Općina Tkon, https://data.europa.eu/data/datasets/vodic-za-gradane-uz-proracun-za-2022-godinu"
+SPDX-License-Identifier = "LicenseRef-hr-open-licence"
+
+[[annotations]]
+path = "xlsx/gb-registrul-vascular-na-ional-uk-carotid-e-3.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Healthcare Quality Improvement Partnership, https://data.europa.eu/data/datasets/round_5_carotid_endarterectomy_audit_english_trust_data"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "xlsx/gb-a-gondoz-s-nemzeti-auditja-az-let-v-g-n--4.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Healthcare Quality Improvement Partnership, https://data.europa.eu/data/datasets/national-audit-of-care-at-the-end-of-life-mental-health-spotlight-audit"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "xlsx/gb-fca-donn-es-relatives-aux-plaintes-des-e-6.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Financial Conduct Authority (FCA), https://data.europa.eu/data/datasets/fca-firm-complaints-data-2021-h2"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "xlsx/gb-i-leiskite-daugiau-nei-25-000-svar-sterl-7.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Royal Armouries, https://data.europa.eu/data/datasets/spend-over-f25-000-in-royal-armouries-period-april-2020-june-2020"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "xlsx/gb-da-ov-opatrenia-pre-osoby-vymenovan-vere-11.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Department for Business, Innovation and Skills, https://data.europa.eu/data/datasets/bis-tax-arrangements-public-sector-appointees"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "xlsx/gb-da-ov-opatrenia-pre-osoby-vymenovan-vere-12.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Department for Business, Innovation and Skills, https://data.europa.eu/data/datasets/bis-tax-arrangements-public-sector-appointees"
+SPDX-License-Identifier = "OGL-UK-3.0"
+
+[[annotations]]
+path = "xlsx/fi-salon-kaupungin-ostolaskut-14.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Salo, https://www.salo.fi"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "xlsx/fi-salon-kaupungin-ostolaskut-15.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Salo, https://www.salo.fi"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "xlsx/fi-salon-kaupungin-ostolaskut-16.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Salo, https://www.salo.fi"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "xlsx/de-wohnungen-nach-wohnungsgr-e-20.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Statistisches Amt der Landeshauptstadt Stuttgart, https://www.govdata.de/ckan/catalog/Statistisches%20Landesamt%20Baden-Württemberg"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "xlsx/de-energieverbrauch-21.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Statistisches Amt der Landeshauptstadt Stuttgart, https://www.govdata.de/ckan/catalog/Statistisches%20Landesamt%20Baden-Württemberg"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "xlsx/de-betreuungs-und-versorgungsquote-von-unte-22.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Statistisches Amt der Landeshauptstadt Stuttgart, https://www.govdata.de/ckan/catalog/Statistisches%20Landesamt%20Baden-Württemberg"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "xlsx/de-personalbestand-im-unmittelbaren-landesd-26.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Statistikstelle Personal bei der Senatsverwaltung für Finanzen, https://www.berlin.de/sen/finanzen/personal/personalstatistik/artikel.13543.php"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "xlsx/de-frankfurt-im-global-financial-centers-in-27.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Frankfurt Main Finance, https://www.longfinance.net/publications/long-finance-reports/the-global-financial-centres-index-39/"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "xlsx/de-doppelhaushalt-2025-26-unterlagen-und-da-28.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Stadt Leipzig, https://data.europa.eu/data/datasets/dc7865f3-eb40-482d-85eb-8e46dedb145d"
+SPDX-License-Identifier = "DL-DE-BY-2.0"
+
+[[annotations]]
+path = "xlsx/de-doppelhaushalt-2025-26-unterlagen-und-da-29.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Stadt Leipzig, https://data.europa.eu/data/datasets/dc7865f3-eb40-482d-85eb-8e46dedb145d"
+SPDX-License-Identifier = "DL-DE-BY-2.0"
+
+[[annotations]]
+path = "xlsx/de-schulen-bretten-30.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Stadt Bretten, https://www.bretten.de/"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "xlsx/nl-projektionsinformationen-wohnungsbaugese-34.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "dataportaal-van-de-nederlandse-overheid, https://data.europa.eu/data/datasets/prognose-informatie-woningcorporaties-dpi2015-hfd1"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "xlsx/be-zuschussverzeichnisse-saint-gilles-37.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Saint-Gilles, https://datastore.brussels/web/data/dataset/3fbe4704-5359-454d-8a8e-2a01fc1fbb4a"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "xlsx/be-zuschussverzeichnisse-saint-gilles-38.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Saint-Gilles, https://datastore.brussels/web/data/dataset/3fbe4704-5359-454d-8a8e-2a01fc1fbb4a"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "xlsx/be-zuschussverzeichnisse-saint-gilles-39.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Saint-Gilles, https://datastore.brussels/web/data/dataset/3fbe4704-5359-454d-8a8e-2a01fc1fbb4a"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "xlsx/be-verzeichnisse-ffentlicher-auftr-ge-ixell-41.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Ixelles, https://datastore.brussels/web/data/dataset/c09f51c9-d45d-4d23-be13-665fa0cd9eb4"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "xlsx/be-verzeichnisse-ffentlicher-auftr-ge-ixell-42.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Ixelles, https://datastore.brussels/web/data/dataset/c09f51c9-d45d-4d23-be13-665fa0cd9eb4"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "xlsx/be-verzeichnisse-ffentlicher-auftr-ge-ander-43.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Anderlecht, https://datastore.brussels/web/data/dataset/83e4176b-cb51-42e5-b88d-d82744ff9ac9"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "xlsx/be-verzeichnisse-ffentlicher-auftr-ge-ander-44.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Anderlecht, https://datastore.brussels/web/data/dataset/83e4176b-cb51-42e5-b88d-d82744ff9ac9"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "xlsx/be-verzeichnisse-ffentlicher-auftr-ge-ander-45.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Anderlecht, https://datastore.brussels/web/data/dataset/83e4176b-cb51-42e5-b88d-d82744ff9ac9"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "xlsx/be-technische-referenz-automatische-indexie-46.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Paradigm, https://datastore.brussels/web/data/dataset/a005d1aa-344a-47de-8899-b0fd706e19cd"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "xlsx/be-technische-referenz-automatische-indexie-47.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Paradigm, https://datastore.brussels/web/data/dataset/a005d1aa-344a-47de-8899-b0fd706e19cd"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "xlsx/be-technische-referenz-automatische-indexie-48.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Paradigm, https://datastore.brussels/web/data/dataset/a005d1aa-344a-47de-8899-b0fd706e19cd"
+SPDX-License-Identifier = "CC0-1.0"
